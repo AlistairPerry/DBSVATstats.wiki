@@ -19,9 +19,16 @@ As reported by Phil & David, there are two statistically-defined subgroups of PD
 
 <img width="524" alt="screen shot 2017-08-06 at 4 24 00 pm" src="https://user-images.githubusercontent.com/23748735/29001150-07a62bc2-7ac4-11e7-9300-2ea122bb7424.png">
 
-These longitudinal models have been explored initially by treating impulsivity and empathy rating-scales as single outcome predictors. It is unknown whether there is overlap between the classification of patients across these single-outcome models, and hence if such changes in impulsivity and empathy follow similar trajectories post-DBS. An alternative option would be to treat the outcome predictors (i.e. empathy & impulsivity changes, psychiatric case [yes/no]) with _multivariate generalized linear mixed models_ (http://cran.ms.unimelb.edu.au/web/packages/MCMCglmm/). 
+These longitudinal models have been explored initially by treating impulsivity and empathy rating-scales as single outcome predictors. However, it is unknown whether:
+1.  There is overlap between the classification of patients across these single-outcome models
+2.  ..And hence if such changes in impulsivity and empathy follow similar trajectories post-DBS.
 
-In doing so, we can address the extent to which certain clinical/phenotypic features influence the sub-group differences in impulsivity/empathy changes post-DBS. Are they influenced by demographic features (i.e. age, sex), the clinical subtype of PD (i.e. tremor/non-tremor, left/right-side onset), or is it rather dependent upon the baseline impulsivity/empathy of patients (which the data is suggesting to this point)?
+An alternative option would be to treat the outcome predictors (i.e. empathy & impulsivity changes, psychiatric case [yes/no]) with _multivariate generalized linear mixed models_ (http://cran.ms.unimelb.edu.au/web/packages/MCMCglmm/). 
+
+In doing so, we can address the extent to which certain clinical/phenotypic features influence the sub-group differences in impulsivity/empathy changes post-DBS. Are they influenced by:
+* Demographic features (i.e. age, sex), 
+* Clinical subtype of PD (i.e. tremor/non-tremor, left/right-side onset), 
+* ..Or rather dependent upon the baseline impulsivity/empathy of patients (which the data is suggesting to this point)?
 
 _Neuroanatomical validation_
 
