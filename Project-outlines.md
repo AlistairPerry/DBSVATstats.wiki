@@ -59,7 +59,7 @@ Describe group-level behavioural changes in gambling behaviour post-DBS and infe
 
 •	Predicting Psychiatric Cases from Diffusion Data
 
-Reconstruct key white matter fibre pathways in impulse-control circuits within the brain. Investigate whether differences in fibre density can be linked to the baseline non-motor profile and the likelihood of impulsivity post-DBS. Use the stimulated electrical field to identify the distribution of connectivity to the stimulation site (i.e. where are the fibres going that are connected to the stimulation site?). Does this method predict psychiatric ‘cases’ more effectively than the electrode positioning data or the pre-DBS patient data?
+Reconstruct key white matter fibre pathways in impulse-control circuits within the brain. Investigate whether differences in fibre density can be linked to the baseline non-motor profile and the likelihood of impulsivity post-DBS. Use the simulated electrical field to identify the distribution of connectivity to the stimulation site (i.e. where are the fibres going that are connected to the stimulation site?). Does this method predict psychiatric ‘cases’ more effectively than the electrode positioning data or the pre-DBS patient data?
 
 
 
