@@ -13,13 +13,16 @@
 
 * Paper almost completed and ready to submit.
 
+
 ## 2. Longitudinal phenotyping of patient sub-groups post-DBS 
 
 As reported by Phil & David, there are two statistically-defined subgroups of PD patient's based on their longitudinal changes in impulsivity and empathy post-DBS:
 
-<img width="524" alt="screen shot 2017-08-06 at 4 24 00 pm" src="https://user-images.githubusercontent.com/23748735/29001150-07a62bc2-7ac4-11e7-9300-2ea122bb7424.png">
+![egbisclusters](https://user-images.githubusercontent.com/23748735/29198512-f4523b5c-7e87-11e7-992b-8ca2b566ec88.png)
+
 
 These longitudinal models have been explored initially by treating impulsivity and empathy rating-scales as single outcome predictors. However, it is unknown whether:
+
 1.  There is overlap between the classification of patients across these single-outcome models
 2.  ..And hence if such changes in impulsivity and empathy follow similar trajectories post-DBS.
 
@@ -30,14 +33,26 @@ In doing so, we can address the extent to which certain clinical/phenotypic feat
 * Clinical subtype of PD (i.e. tremor/non-tremor, left/right-side onset), 
 * ..Or rather dependent upon the baseline impulsivity/empathy of patients (which the data is suggesting to this point)?
 
+
 _Neuroanatomical validation_
 
-It is of further interest to determine whether is there any anatomical underpinning to the (potentially) derived sub-group clusters. The anatomical correlates can be either:
+It is of further interest to determine whether is there any anatomical underpinning to the (potentially) derived sub-group clusters.
+
+From the above clusters, I have pulled out those with usable dMRI scans (_n_ = 33):
+
+![fixelsamplebisclusfreq](https://user-images.githubusercontent.com/23748735/29198547-60689d0e-7e88-11e7-9ae5-dd70db3ac65a.png)
+
+The anatomical correlates can be either:
 
 * Fiber-density calculations of particular white-matter fibers implicated in PD (and also those linked to emotional processing / executive functions)
 * Voxel-wise calculations of microscopic fiber-density (i.e. fixel-based analysis) (https://www.ncbi.nlm.nih.gov/pubmed/27639350)
 
 The follow-up neuronatomical analysis can be obviously statistically treated through a between-groups test (Cluster 1 <> Cluster 2) or some form of correlation with model parameters derived from the _multivariate generalized linear mixed model_ (i.e. extent to which each subject's variance is captured by the model).
+
+I have performed a between groups contrast (group A > group B) for the fixel based analysis, with the below fixels (blue) showing statistically significant (_p_ < 0.05, uncorrected) differences.
+
+<img width="929" alt="screen shot 2017-08-11 at 11 23 53 am" src="https://user-images.githubusercontent.com/23748735/29198555-7258ce1c-7e88-11e7-834c-12eafcbab689.png">
+
 
 ### Methodological considerations:
 
