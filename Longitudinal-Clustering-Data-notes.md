@@ -1,4 +1,4 @@
-### Data variables for longitudinal phenotyping
+# Data variables for longitudinal phenotyping
 
 ## Baseline variables
 * Age
@@ -6,7 +6,8 @@
 * Clinical subtype
 * Hoehn Yahr Stage
 * Years since diagnosis
-* Side of onset 
+* Side of onset
+* LEDD 
 
 Should all be random effects?
 
