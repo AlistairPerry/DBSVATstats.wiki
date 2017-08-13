@@ -19,3 +19,5 @@ Should all be random effects?
 * LN Hayling AB Errors
 * LN Delay Discounting
 * LN ELF Violations  
+
+Scores might need to be inverted, so worse performance/clinical impairments = higher scores?
