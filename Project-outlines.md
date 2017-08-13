@@ -26,7 +26,7 @@ These longitudinal models have been explored initially by treating impulsivity a
 1.  There is overlap between the classification of patients across these single-outcome models
 2.  ..And hence if such changes in impulsivity and empathy follow similar trajectories post-DBS.
 
-An alternative option would be to treat the outcome predictors (i.e. empathy & impulsivity changes, psychiatric case [yes/no]) with _multivariate generalized linear mixed models_ (http://cran.ms.unimelb.edu.au/web/packages/MCMCglmm/). 
+An alternative option would be to treat the outcome predictors (i.e. empathy & impulsivity changes, psychiatric case [yes/no]) with _multivariate generalized linear mixed models_ (https://cran.r-project.org/web/packages/mixAK/mixAK.pdf). 
 
 In doing so, we can address the extent to which certain clinical/phenotypic features influence the sub-group differences in impulsivity/empathy changes post-DBS. Are they influenced by:
 * Demographic features (i.e. age, sex), 
