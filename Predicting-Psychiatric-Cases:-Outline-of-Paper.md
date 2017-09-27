@@ -9,13 +9,13 @@ We want to use our dataset to identify predictors of this phenomenon, in order t
 
 ### Introduction:
 
-* Literature review (_already completed_). Note the conflicting literature on PD patients with impulse-control disorders, behavioural addictions. Some do well after DBS, some do poorly. Note the preliminary evidence that ventral stimulation within the STN is more likely to be associated with psychiatric symptoms. Although most evidence at the level of the case report. Some pre-clinical evidence from non-human primates. Diffusion imaging in this cohort has focussed on motor symptoms, but some evidence of a role for certain key tracts (STN-IFG and STN-SMA) in inhibitory control. GThe medial forebrain bundle is another potential source of psychiatric change.
+* Literature review (_already completed_). Note the conflicting literature on PD patients with impulse-control disorders, behavioural addictions. Some do well after DBS, some do poorly. Note the preliminary evidence that ventral stimulation within the STN is more likely to be associated with psychiatric symptoms. Although most evidence at the level of the case report. Some pre-clinical evidence from non-human primates. Diffusion imaging in this cohort has focussed on motor symptoms, but some evidence of a role for certain key tracts (STN-IFG and STN-SMA) in inhibitory control. The medial forebrain bundle is another potential source of psychiatric change.
  
 * Define _"caseness"_ in this cohort: Stimulation-dependent psychiatric symptoms with a characteristic phenomenology - mood elevation, irritability, impulsivity, loss of empathy. Significant enough to cause personal impairment or relationship disruption. As assessed by a psychiatrist with expertise in movement disorders. 
 
 ### Methodology:
 
-* __Summary of study cohort and measures employed:__ Describe surgical pathway. We are also using some caregiver-derived variables to due reported discrepancy between patient and caregiver assessment of psychiatric change (cite relevant papers).
+* __Summary of study cohort and measures employed:__ Describe surgical pathway. We are also using some caregiver-derived variables  due to reported discrepancy between patient and caregiver assessment of psychiatric change (cite relevant papers).
 
 * __Psychiatric and neuropsychological symptom scales.__ Can the non-motor symptom profile at baseline predict caseness? Use the LASSO optimisation and regularisation paradigm for this method. Cluster key variables (_BIS, EQ, Hayling, ELF_) using the Calinski-Harabasz criterion. Can high or low cluster assignment be predicted without collinearity?   
 
