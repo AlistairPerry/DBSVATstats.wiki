@@ -9,7 +9,7 @@
 * `ELFout_F3Diff <- TimepointPlusAnatomical$ELF_FU3Diff`
 
 Remove NAs (# behavioural variables needs to match # VAT volume data)
-* `ELFout_F3Diff[is.na(ELFout_F3Diff)]<- mean(ELFout_F3Diff,na.rm = T)
+* `ELFout_F3Diff[is.na(ELFout_F3Diff)]<- mean(ELFout_F3Diff,na.rm = T)`
 
 Now Write
 * `write(ELFout_FU3Diff, file="ELF_FU3Diff.txt", ncolumns=1)`
