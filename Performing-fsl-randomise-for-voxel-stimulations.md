@@ -32,7 +32,7 @@ Copy VATdata file into randomise working directory
 * `rsync allRSTNvat.nii /mnt/data/alistairp/Park/VAToutput/randomise/FU3/`
 
 And voxels consistently stimulated across subjects
-* `rsync allRSTNvat.nii /mnt/data/alistairp/Park/VAToutput/randomise/FU3/`
+* `rsync VATdataabvthr.nii /mnt/data/alistairp/Park/VAToutput/randomise/FU3/`
 
 ## 3. Create design matrices
 Again, now just the ELF changes
